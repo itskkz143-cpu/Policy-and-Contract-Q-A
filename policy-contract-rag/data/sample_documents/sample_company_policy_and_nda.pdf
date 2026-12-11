@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 917 >>
+stream
+BT
+/F1 11 Tf
+50 740 Td
+16 TL
+(ACME TECH SOLUTIONS - EMPLOYEE HANDBOOK & VENDOR NDA \(2026\)) Tj
+T* (Section 1: Working Hours and Leave Policy) Tj
+T* (1.1 Standard Working Hours: Full-time employees work 40 hours per week, Monday through Friday,) Tj
+T* (from 9:00 AM to 6:00 PM local time, including a 60-minute unpaid lunch break.) Tj
+T* (1.2 Annual Paid Leave: Full-time employees receive 20 business days of paid annual leave per) Tj
+T* (calendar year. Up to 5 unused annual leave days may be carried over into the next year.) Tj
+T* (1.3 Sick Leave: Employees are entitled to 10 paid sick days per year. A medical certificate is) Tj
+T* (required if an employee is absent for more than 3 consecutive working days.) Tj
+T* (1.4 Parental Leave: Primary caregivers receive 16 weeks of fully paid parental leave, and) Tj
+T* (secondary caregivers receive 6 weeks of paid leave within 12 months of birth or adoption.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 936 >>
+stream
+BT
+/F1 11 Tf
+50 740 Td
+16 TL
+(Section 2: Remote Work and Information Security Policy) Tj
+T* (2.1 Hybrid Schedule: Eligible staff may work remotely up to 2 days per week \(Tuesday and) Tj
+T* (Thursday\) after completing their 90-day onboarding probation period with manager approval.) Tj
+T* (2.2 Home Office Stipend: Acme Tech Solutions provides a one-time $500 ergonomic equipment) Tj
+T* (reimbursement for full-time remote-eligible employees upon submission of itemized receipts.) Tj
+T* (2.3 Security Rules: Employees must connect exclusively through the company VPN when accessing) Tj
+T* (internal repositories from outside the office. Public Wi-Fi without VPN is strictly prohibited.) Tj
+T* (2.4 Data Retention: Sensitive client files must not be stored on personal USB drives or) Tj
+T* (unapproved cloud storage accounts. All lost or stolen company laptops must be reported to) Tj
+T* (IT Security within 4 hours of discovery.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 978 >>
+stream
+BT
+/F1 11 Tf
+50 740 Td
+16 TL
+(Section 3: Mutual Non-Disclosure Agreement \(NDA\) & Termination Terms) Tj
+T* (3.1 Confidential Information: Includes source code, pricing schedules, customer lists, product) Tj
+T* (roadmaps, and unpublished financial records disclosed between Acme Tech Solutions and Vendor.) Tj
+T* (3.2 Confidentiality Duration: The Receiving Party must protect all Confidential Information) Tj
+T* (using reasonable care for a period of 3 years following the termination of this Agreement.) Tj
+T* (3.3 Permitted Exceptions: Confidentiality obligations do not apply to information that becomes) Tj
+T* (publicly available through no fault of the Receiving Party or is required by court order.) Tj
+T* (3.4 Termination Notice: Either party may terminate the vendor service agreement without cause) Tj
+T* (by providing 30 calendar days written notice. Material breaches not cured within 14 calendar) Tj
+T* (days after written notice allow immediate termination.) Tj
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000001291 00000 n 
+0000001417 00000 n 
+0000002404 00000 n 
+0000002530 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+3559
+%%EOF

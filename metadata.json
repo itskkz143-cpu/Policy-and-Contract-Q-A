@@ -1,0 +1,6 @@
+{
+  "name": "Policy and Contract Q&A System",
+  "description": "Upload policy documents, employee handbooks, and PDF contracts to ask grounded questions with exact document and page citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
